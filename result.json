@@ -1,0 +1,3393 @@
+{
+ "name": "Admins Stars",
+ "type": "private_supergroup",
+ "id": 2267406922,
+ "messages": [
+  {
+   "id": 67445,
+   "type": "message",
+   "date": "2025-09-30T23:25:13",
+   "date_unixtime": "1759262113",
+   "from": "↻ DIGI ANTI ⇦",
+   "from_id": "user691147834",
+   "text": [
+    "سلام ",
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    " عزیز\nبه گروه Admins Stars خوش امدید 🌾\n\nساعت ›› ۲۳:۲۵ ( سه‌شنبه ۰۸ مهر ۱۴۰۴ )"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سلام "
+    },
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": " عزیز\nبه گروه Admins Stars خوش امدید 🌾\n\nساعت ›› ۲۳:۲۵ ( سه‌شنبه ۰۸ مهر ۱۴۰۴ )"
+    }
+   ]
+  },
+  {
+   "id": 67446,
+   "type": "message",
+   "date": "2025-09-30T23:25:44",
+   "date_unixtime": "1759262144",
+   "edited": "2025-09-30T23:25:49",
+   "edited_unixtime": "1759262149",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "reply_to_message_id": 67445,
+   "text": "سلام رسول",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سلام رسول"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:25:49"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67447,
+   "type": "message",
+   "date": "2025-09-30T23:26:04",
+   "date_unixtime": "1759262164",
+   "edited": "2025-09-30T23:26:07",
+   "edited_unixtime": "1759262167",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67445,
+   "text": "خوش اومدیی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خوش اومدیی"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:26:07"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67448,
+   "type": "message",
+   "date": "2025-09-30T23:26:09",
+   "date_unixtime": "1759262169",
+   "edited": "2025-09-30T23:26:19",
+   "edited_unixtime": "1759262179",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67445,
+   "text": "خوش اومدی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خوش اومدی"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:26:19"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67449,
+   "type": "message",
+   "date": "2025-09-30T23:26:24",
+   "date_unixtime": "1759262184",
+   "edited": "2025-09-30T23:26:29",
+   "edited_unixtime": "1759262189",
+   "from": "رسول ایرانمنش",
+   "from_id": "user8262400930",
+   "text": "سلام ممنونم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سلام ممنونم"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "єℓι",
+        "from_id": "user171334138",
+        "date": "2025-09-30T23:26:34"
+       },
+       {
+        "from": "Kasra P🪻",
+        "from_id": "user6671052804",
+        "date": "2025-09-30T23:26:29"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67450,
+   "type": "message",
+   "date": "2025-09-30T23:26:39",
+   "date_unixtime": "1759262199",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "reply_to_message_id": 67449,
+   "text": "ادمین کدوم چنل هستین ؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ادمین کدوم چنل هستین ؟"
+    }
+   ]
+  },
+  {
+   "id": 67451,
+   "type": "message",
+   "date": "2025-09-30T23:27:32",
+   "date_unixtime": "1759262252",
+   "from": "ᴇғɪ ᴢᴢ",
+   "from_id": "user5473398116",
+   "reply_to_message_id": 67450,
+   "text": "چنل رسول دیواکس",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "چنل رسول دیواکس"
+    }
+   ]
+  },
+  {
+   "id": 67452,
+   "type": "message",
+   "date": "2025-09-30T23:27:45",
+   "date_unixtime": "1759262265",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67449,
+   "text": "وات دههههه فاکککککک",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "وات دههههه فاکککککک"
+    }
+   ]
+  },
+  {
+   "id": 67453,
+   "type": "message",
+   "date": "2025-09-30T23:27:48",
+   "date_unixtime": "1759262268",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "file": "stickers/sticker.webp",
+   "file_name": "sticker.webp",
+   "file_size": 19442,
+   "thumbnail": "stickers/sticker.webp_thumb.jpg",
+   "thumbnail_file_size": 11038,
+   "media_type": "sticker",
+   "sticker_emoji": "😂",
+   "mime_type": "image/webp",
+   "width": 468,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67454,
+   "type": "message",
+   "date": "2025-09-30T23:27:52",
+   "date_unixtime": "1759262272",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "reply_to_message_id": 67451,
+   "text": "😱😱",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😱😱"
+    }
+   ]
+  },
+  {
+   "id": 67455,
+   "type": "message",
+   "date": "2025-09-30T23:28:00",
+   "date_unixtime": "1759262280",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67452,
+   "text": "ایرانمنش تو نبودی؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایرانمنش تو نبودی؟"
+    }
+   ]
+  },
+  {
+   "id": 67456,
+   "type": "message",
+   "date": "2025-09-30T23:28:08",
+   "date_unixtime": "1759262288",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67455,
+   "text": "اسم بابام هم رسوله",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اسم بابام هم رسوله"
+    }
+   ]
+  },
+  {
+   "id": 67457,
+   "type": "message",
+   "date": "2025-09-30T23:28:10",
+   "date_unixtime": "1759262290",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "ریدمممممممم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ریدمممممممم"
+    }
+   ]
+  },
+  {
+   "id": 67458,
+   "type": "message",
+   "date": "2025-09-30T23:28:16",
+   "date_unixtime": "1759262296",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67456,
+   "text": "ریدممممم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ریدممممم"
+    }
+   ]
+  },
+  {
+   "id": 67459,
+   "type": "message",
+   "date": "2025-09-30T23:28:21",
+   "date_unixtime": "1759262301",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67456,
+   "text": "این بدهههه😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این بدهههه😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67460,
+   "type": "message",
+   "date": "2025-09-30T23:28:21",
+   "date_unixtime": "1759262301",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "باور کن این مبیناست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باور کن این مبیناست"
+    }
+   ]
+  },
+  {
+   "id": 67461,
+   "type": "message",
+   "date": "2025-09-30T23:28:23",
+   "date_unixtime": "1759262303",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "🤣🤣🤣🤣🤣🤣🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣🤣🤣🤣🤣🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67462,
+   "type": "message",
+   "date": "2025-09-30T23:28:27",
+   "date_unixtime": "1759262307",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/IMG_4497.MP4",
+   "file_name": "IMG_4497.MP4",
+   "file_size": 920685,
+   "thumbnail": "video_files/IMG_4497.MP4_thumb.jpg",
+   "thumbnail_file_size": 12412,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 960,
+   "height": 1260,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67463,
+   "type": "message",
+   "date": "2025-09-30T23:28:28",
+   "date_unixtime": "1759262308",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "واییییی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واییییی"
+    }
+   ]
+  },
+  {
+   "id": 67464,
+   "type": "message",
+   "date": "2025-09-30T23:28:32",
+   "date_unixtime": "1759262312",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "🤣🤣🤣🤣🤣🤣🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣🤣🤣🤣🤣🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67465,
+   "type": "message",
+   "date": "2025-09-30T23:28:32",
+   "date_unixtime": "1759262312",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "ریییییییدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ریییییییدم"
+    }
+   ]
+  },
+  {
+   "id": 67466,
+   "type": "message",
+   "date": "2025-09-30T23:28:41",
+   "date_unixtime": "1759262321",
+   "from": "ᴇғɪ ᴢᴢ",
+   "from_id": "user5473398116",
+   "reply_to_message_id": 67456,
+   "text": "اوههه😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اوههه😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67467,
+   "type": "message",
+   "date": "2025-09-30T23:28:44",
+   "date_unixtime": "1759262324",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "دنیای کوچیکیه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دنیای کوچیکیه"
+    }
+   ]
+  },
+  {
+   "id": 67468,
+   "type": "message",
+   "date": "2025-09-30T23:28:48",
+   "date_unixtime": "1759262328",
+   "edited": "2025-09-30T23:29:03",
+   "edited_unixtime": "1759262343",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "جدی یه لحظه فکر کردم بابامه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "جدی یه لحظه فکر کردم بابامه"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "𝓡𝓮𝓲𝓱𝓪𝓷𝓮",
+        "from_id": "user7539711917",
+        "date": "2025-09-30T23:29:03"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67469,
+   "type": "message",
+   "date": "2025-09-30T23:29:14",
+   "date_unixtime": "1759262354",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "reply_to_message_id": 67468,
+   "text": "بابات فن پیج کومان داره؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بابات فن پیج کومان داره؟"
+    }
+   ]
+  },
+  {
+   "id": 67470,
+   "type": "message",
+   "date": "2025-09-30T23:29:21",
+   "date_unixtime": "1759262361",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67469,
+   "text": "😂😂😂😂😂😂😂😂😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😂😂😂😂😂😂😂😂😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67471,
+   "type": "message",
+   "date": "2025-09-30T23:29:24",
+   "date_unixtime": "1759262364",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67469,
+   "text": "باباش خیلی باحاله",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "باباش خیلی باحاله"
+    }
+   ]
+  },
+  {
+   "id": 67472,
+   "type": "message",
+   "date": "2025-09-30T23:29:24",
+   "date_unixtime": "1759262364",
+   "edited": "2025-09-30T23:29:32",
+   "edited_unixtime": "1759262372",
+   "from": "ᴇғɪ ᴢᴢ",
+   "from_id": "user5473398116",
+   "reply_to_message_id": 67449,
+   "text": "چنل والدین ادمینا یجا دیگه‌س اشتباه اومدین..",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "چنل والدین ادمینا یجا دیگه‌س اشتباه اومدین.."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:30:19"
+       },
+       {
+        "from": "𝓡𝓮𝓲𝓱𝓪𝓷𝓮",
+        "from_id": "user7539711917",
+        "date": "2025-09-30T23:29:41"
+       },
+       {
+        "from": "Kasra P🪻",
+        "from_id": "user6671052804",
+        "date": "2025-09-30T23:29:34"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67473,
+   "type": "message",
+   "date": "2025-09-30T23:29:25",
+   "date_unixtime": "1759262365",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67467,
+   "text": ".",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "."
+    }
+   ]
+  },
+  {
+   "id": 67474,
+   "type": "message",
+   "date": "2025-09-30T23:29:29",
+   "date_unixtime": "1759262369",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "بهش میخوره داشته باشه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بهش میخوره داشته باشه"
+    }
+   ]
+  },
+  {
+   "id": 67475,
+   "type": "message",
+   "date": "2025-09-30T23:29:31",
+   "date_unixtime": "1759262371",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67472,
+   "text": "🤣🤣🤣🤣🤣🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣🤣🤣🤣🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67476,
+   "type": "message",
+   "date": "2025-09-30T23:29:43",
+   "date_unixtime": "1759262383",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67472,
+   "text": "واییی😂😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واییی😂😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67477,
+   "type": "message",
+   "date": "2025-09-30T23:30:10",
+   "date_unixtime": "1759262410",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "text": "عواقب حذف گپ",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "عواقب حذف گپ"
+    }
+   ]
+  },
+  {
+   "id": 67478,
+   "type": "message",
+   "date": "2025-09-30T23:30:13",
+   "date_unixtime": "1759262413",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "وقتی میگیم کومان خانوادگیه:",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "وقتی میگیم کومان خانوادگیه:"
+    }
+   ]
+  },
+  {
+   "id": 67479,
+   "type": "message",
+   "date": "2025-09-30T23:30:17",
+   "date_unixtime": "1759262417",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "photo": "photos/photo_1@30-09-2025_23-30-17.jpg",
+   "photo_file_size": 59578,
+   "width": 576,
+   "height": 1280,
+   "text": "اقا اینو دارم جدی میگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اقا اینو دارم جدی میگم"
+    }
+   ]
+  },
+  {
+   "id": 67480,
+   "type": "message",
+   "date": "2025-09-30T23:30:23",
+   "date_unixtime": "1759262423",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67477,
+   "text": "😂😂😂😂😂😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😂😂😂😂😂😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67481,
+   "type": "message",
+   "date": "2025-09-30T23:31:20",
+   "date_unixtime": "1759262480",
+   "edited": "2025-09-30T23:31:51",
+   "edited_unixtime": "1759262511",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67449,
+   "text": "جدی فامیلیت ایرانمنشه؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "جدی فامیلیت ایرانمنشه؟"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:31:51"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67482,
+   "type": "message",
+   "date": "2025-09-30T23:31:33",
+   "date_unixtime": "1759262493",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67479,
+   "text": "ایول مرسی بابت اطلاعات بانکی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایول مرسی بابت اطلاعات بانکی"
+    }
+   ]
+  },
+  {
+   "id": 67483,
+   "type": "message",
+   "date": "2025-09-30T23:31:43",
+   "date_unixtime": "1759262503",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67482,
+   "text": "خالیه بدردت نمیخوره",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خالیه بدردت نمیخوره"
+    }
+   ]
+  },
+  {
+   "id": 67484,
+   "type": "message",
+   "date": "2025-09-30T23:31:43",
+   "date_unixtime": "1759262503",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67481,
+   "text": "اخه چرا باید یه چیز دیگه بزاره😂🚶‍♀",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اخه چرا باید یه چیز دیگه بزاره😂🚶‍♀"
+    }
+   ]
+  },
+  {
+   "id": 67485,
+   "type": "message",
+   "date": "2025-09-30T23:31:52",
+   "date_unixtime": "1759262512",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67481,
+   "text": "چنلش کدومه اصا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "چنلش کدومه اصا"
+    }
+   ]
+  },
+  {
+   "id": 67486,
+   "type": "message",
+   "date": "2025-09-30T23:31:56",
+   "date_unixtime": "1759262516",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67484,
+   "text": "بابا خیلی مشکوکه😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بابا خیلی مشکوکه😭"
+    }
+   ]
+  },
+  {
+   "id": 67487,
+   "type": "message",
+   "date": "2025-09-30T23:32:13",
+   "date_unixtime": "1759262533",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "عمو لینک چنلتو بده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "عمو لینک چنلتو بده"
+    }
+   ]
+  },
+  {
+   "id": 67488,
+   "type": "message",
+   "date": "2025-09-30T23:32:13",
+   "date_unixtime": "1759262533",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67486,
+   "text": "بعید هم نیس بابات باشه😔😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بعید هم نیس بابات باشه😔😂"
+    }
+   ]
+  },
+  {
+   "id": 67489,
+   "type": "message",
+   "date": "2025-09-30T23:32:24",
+   "date_unixtime": "1759262544",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67485,
+   "text": "والا فعلا چیزی نگفته",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "والا فعلا چیزی نگفته"
+    }
+   ]
+  },
+  {
+   "id": 67490,
+   "type": "message",
+   "date": "2025-09-30T23:32:29",
+   "date_unixtime": "1759262549",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67483,
+   "text": "نه البته دارم ماشینامو میفروشم ۷۰ تومنی داره میاد توی حسابم.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه البته دارم ماشینامو میفروشم ۷۰ تومنی داره میاد توی حسابم."
+    }
+   ]
+  },
+  {
+   "id": 67491,
+   "type": "message",
+   "date": "2025-09-30T23:32:49",
+   "date_unixtime": "1759262569",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67487,
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    ""
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "id": 67492,
+   "type": "message",
+   "date": "2025-09-30T23:33:10",
+   "date_unixtime": "1759262590",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67489,
+   "text": "جاسوس موساد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "جاسوس موساد"
+    }
+   ]
+  },
+  {
+   "id": 67493,
+   "type": "message",
+   "date": "2025-09-30T23:33:18",
+   "date_unixtime": "1759262598",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67491,
+   "text": "وای نمیتونم😭😭😭😭😭😭 تا حالا ندیدم اسم بابام جایی تگ بشه😭😭😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "وای نمیتونم😭😭😭😭😭😭 تا حالا ندیدم اسم بابام جایی تگ بشه😭😭😭"
+    }
+   ]
+  },
+  {
+   "id": 67494,
+   "type": "message",
+   "date": "2025-09-30T23:33:22",
+   "date_unixtime": "1759262602",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "مارو جاسوس سپاه میکشه نه موساد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مارو جاسوس سپاه میکشه نه موساد"
+    }
+   ]
+  },
+  {
+   "id": 67495,
+   "type": "message",
+   "date": "2025-09-30T23:33:24",
+   "date_unixtime": "1759262604",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/IMG_4497.MP4",
+   "file_name": "IMG_4497.MP4",
+   "file_size": 920685,
+   "thumbnail": "video_files/IMG_4497.MP4_thumb.jpg",
+   "thumbnail_file_size": 12412,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 960,
+   "height": 1260,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67496,
+   "type": "message",
+   "date": "2025-09-30T23:33:28",
+   "date_unixtime": "1759262608",
+   "edited": "2025-09-30T23:33:34",
+   "edited_unixtime": "1759262614",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67492,
+   "text": "من گفتم خوش اومدی بهم بیلاخ داد😂🚶‍♀",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "من گفتم خوش اومدی بهم بیلاخ داد😂🚶‍♀"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:33:45"
+       },
+       {
+        "from": "AMiИ",
+        "from_id": "user8080371078",
+        "date": "2025-09-30T23:33:34"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67497,
+   "type": "message",
+   "date": "2025-09-30T23:33:38",
+   "date_unixtime": "1759262618",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67496,
+   "text": "دیدم دلم سوخت🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیدم دلم سوخت🤣"
+    }
+   ]
+  },
+  {
+   "id": 67498,
+   "type": "message",
+   "date": "2025-09-30T23:33:41",
+   "date_unixtime": "1759262621",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67496,
+   "text": "😂😂😂😂😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😂😂😂😂😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67499,
+   "type": "message",
+   "date": "2025-09-30T23:33:46",
+   "date_unixtime": "1759262626",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67493,
+   "text": "الان با هربار دیدنش یکم استرس میگیری😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "الان با هربار دیدنش یکم استرس میگیری😂"
+    }
+   ]
+  },
+  {
+   "id": 67500,
+   "type": "message",
+   "date": "2025-09-30T23:33:53",
+   "date_unixtime": "1759262633",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "reply_to_message_id": 67496,
+   "text": "به من قلب داد 🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به من قلب داد 🤣"
+    }
+   ]
+  },
+  {
+   "id": 67501,
+   "type": "message",
+   "date": "2025-09-30T23:33:57",
+   "date_unixtime": "1759262637",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67499,
+   "text": "دقیقا حس میکنم بابامه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا حس میکنم بابامه"
+    }
+   ]
+  },
+  {
+   "id": 67502,
+   "type": "message",
+   "date": "2025-09-30T23:34:05",
+   "date_unixtime": "1759262645",
+   "edited": "2025-09-30T23:34:08",
+   "edited_unixtime": "1759262648",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67500,
+   "text": "برا من آتیش زد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "برا من آتیش زد"
+    }
+   ]
+  },
+  {
+   "id": 67503,
+   "type": "message",
+   "date": "2025-09-30T23:34:26",
+   "date_unixtime": "1759262666",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "ای وای بابام لفت داد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ای وای بابام لفت داد"
+    }
+   ]
+  },
+  {
+   "id": 67504,
+   "type": "message",
+   "date": "2025-09-30T23:34:27",
+   "date_unixtime": "1759262667",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67500,
+   "text": "به کسرا هم اتیش\nفکر کنم با پسرا اوکیه😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به کسرا هم اتیش\nفکر کنم با پسرا اوکیه😂"
+    }
+   ]
+  },
+  {
+   "id": 67505,
+   "type": "message",
+   "date": "2025-09-30T23:34:36",
+   "date_unixtime": "1759262676",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "reply_to_message_id": 67504,
+   "text": "💀",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "💀"
+    }
+   ]
+  },
+  {
+   "id": 67506,
+   "type": "message",
+   "date": "2025-09-30T23:34:36",
+   "date_unixtime": "1759262676",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67503,
+   "text": "نه هسته",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه هسته"
+    }
+   ]
+  },
+  {
+   "id": 67507,
+   "type": "message",
+   "date": "2025-09-30T23:34:43",
+   "date_unixtime": "1759262683",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67503,
+   "text": "نه هست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه هست"
+    }
+   ]
+  },
+  {
+   "id": 67508,
+   "type": "message",
+   "date": "2025-09-30T23:34:43",
+   "date_unixtime": "1759262683",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67504,
+   "text": "دقیقا میخواستم بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقا میخواستم بگم"
+    }
+   ]
+  },
+  {
+   "id": 67509,
+   "type": "message",
+   "date": "2025-09-30T23:35:07",
+   "date_unixtime": "1759262707",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "کی اوردتش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کی اوردتش"
+    }
+   ]
+  },
+  {
+   "id": 67510,
+   "type": "message",
+   "date": "2025-09-30T23:35:25",
+   "date_unixtime": "1759262725",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "آقای ایرانمش کم حرف هستن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "آقای ایرانمش کم حرف هستن"
+    }
+   ]
+  },
+  {
+   "id": 67511,
+   "type": "message",
+   "date": "2025-09-30T23:35:34",
+   "date_unixtime": "1759262734",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67510,
+   "text": "😭😭😭😭😭😭😭😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😭😭😭😭😭😭😭😭"
+    }
+   ]
+  },
+  {
+   "id": 67512,
+   "type": "message",
+   "date": "2025-09-30T23:35:45",
+   "date_unixtime": "1759262745",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67509,
+   "text": "والا همه بی‌خبریم\nخودشم ریکت میده می‌ره😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "والا همه بی‌خبریم\nخودشم ریکت میده می‌ره😂"
+    }
+   ]
+  },
+  {
+   "id": 67513,
+   "type": "message",
+   "date": "2025-09-30T23:35:48",
+   "date_unixtime": "1759262748",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67510,
+   "text": "ادن همیشه بهم میگه اقای ایرانمنش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ادن همیشه بهم میگه اقای ایرانمنش"
+    }
+   ]
+  },
+  {
+   "id": 67514,
+   "type": "message",
+   "date": "2025-09-30T23:36:09",
+   "date_unixtime": "1759262769",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67513,
+   "text": "آقای پسند هستم، خوشبختم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "آقای پسند هستم، خوشبختم"
+    }
+   ]
+  },
+  {
+   "id": 67515,
+   "type": "message",
+   "date": "2025-09-30T23:36:12",
+   "date_unixtime": "1759262772",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67512,
+   "file": "video_files/IMG_4497.MP4",
+   "file_name": "IMG_4497.MP4",
+   "file_size": 920685,
+   "thumbnail": "video_files/IMG_4497.MP4_thumb.jpg",
+   "thumbnail_file_size": 12412,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 960,
+   "height": 1260,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67516,
+   "type": "message",
+   "date": "2025-09-30T23:36:13",
+   "date_unixtime": "1759262773",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    " \nتوروخدا یه چیزی بگو😔🤌"
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": " \nتوروخدا یه چیزی بگو😔🤌"
+    }
+   ]
+  },
+  {
+   "id": 67517,
+   "type": "message",
+   "date": "2025-09-30T23:36:34",
+   "date_unixtime": "1759262794",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "مهدی شنیدم سیگار میکشی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهدی شنیدم سیگار میکشی"
+    }
+   ]
+  },
+  {
+   "id": 67518,
+   "type": "message",
+   "date": "2025-09-30T23:36:46",
+   "date_unixtime": "1759262806",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    " \nتورو خدا یچی بگو کم کم دارم به این پی میبرم واقعا بابامی"
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": " \nتورو خدا یچی بگو کم کم دارم به این پی میبرم واقعا بابامی"
+    }
+   ]
+  },
+  {
+   "id": 67519,
+   "type": "message",
+   "date": "2025-09-30T23:36:48",
+   "date_unixtime": "1759262808",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "مهدی پوبون بزارم خوشش بیاد یهنی باباته؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهدی پوبون بزارم خوشش بیاد یهنی باباته؟"
+    }
+   ]
+  },
+  {
+   "id": 67520,
+   "type": "message",
+   "date": "2025-09-30T23:36:56",
+   "date_unixtime": "1759262816",
+   "from": "ᴇғɪ ᴢᴢ",
+   "from_id": "user5473398116",
+   "text": "صدبار گقتم برا مامان باباهاتون تلگرامو اینستا نصب نکنین گوش نکردین ک",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "صدبار گقتم برا مامان باباهاتون تلگرامو اینستا نصب نکنین گوش نکردین ک"
+    }
+   ]
+  },
+  {
+   "id": 67521,
+   "type": "message",
+   "date": "2025-09-30T23:36:59",
+   "date_unixtime": "1759262819",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67517,
+   "text": "من از سیگار بدم میاد😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "من از سیگار بدم میاد😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67522,
+   "type": "message",
+   "date": "2025-09-30T23:37:03",
+   "date_unixtime": "1759262823",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67520,
+   "text": "😂😂😂😂😂😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😂😂😂😂😂😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67523,
+   "type": "message",
+   "date": "2025-09-30T23:37:06",
+   "date_unixtime": "1759262826",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67520,
+   "text": "🤣🤣🤣🤣🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣🤣🤣🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67524,
+   "type": "message",
+   "date": "2025-09-30T23:37:07",
+   "date_unixtime": "1759262827",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67521,
+   "text": "فقط تریاک",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فقط تریاک"
+    }
+   ]
+  },
+  {
+   "id": 67525,
+   "type": "message",
+   "date": "2025-09-30T23:37:14",
+   "date_unixtime": "1759262834",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "reply_to_message_id": 67520,
+   "text": "🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣"
+    }
+   ]
+  },
+  {
+   "id": 67526,
+   "type": "message",
+   "date": "2025-09-30T23:37:23",
+   "date_unixtime": "1759262843",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67521,
+   "text": "اینجوری میگی بابات نفهمه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اینجوری میگی بابات نفهمه"
+    }
+   ]
+  },
+  {
+   "id": 67527,
+   "type": "message",
+   "date": "2025-09-30T23:37:44",
+   "date_unixtime": "1759262864",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "text": "اینکه سین میزنه هیچی نمیگه بیشتر عجیب میکنه ماجرا رو😂🚶‍♀",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اینکه سین میزنه هیچی نمیگه بیشتر عجیب میکنه ماجرا رو😂🚶‍♀"
+    }
+   ]
+  },
+  {
+   "id": 67528,
+   "type": "message",
+   "date": "2025-09-30T23:37:49",
+   "date_unixtime": "1759262869",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67526,
+   "text": "نه جدی میگم، پدربزرگم سیگاری بوده بدم میاد",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه جدی میگم، پدربزرگم سیگاری بوده بدم میاد"
+    }
+   ]
+  },
+  {
+   "id": 67529,
+   "type": "message",
+   "date": "2025-09-30T23:38:05",
+   "date_unixtime": "1759262885",
+   "edited": "2025-09-30T23:38:13",
+   "edited_unixtime": "1759262893",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    " \nCan you speak persian?"
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": " \nCan you speak persian?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:38:13"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67530,
+   "type": "message",
+   "date": "2025-09-30T23:38:13",
+   "date_unixtime": "1759262893",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "reply_to_message_id": 67529,
+   "text": "🤣🤣وایی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣وایی"
+    }
+   ]
+  },
+  {
+   "id": 67531,
+   "type": "message",
+   "date": "2025-09-30T23:38:16",
+   "date_unixtime": "1759262896",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67529,
+   "text": "ریدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ریدم"
+    }
+   ]
+  },
+  {
+   "id": 67532,
+   "type": "message",
+   "date": "2025-09-30T23:38:25",
+   "date_unixtime": "1759262905",
+   "edited": "2025-09-30T23:38:40",
+   "edited_unixtime": "1759262920",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "text": "ایرانمنشه مثلا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایرانمنشه مثلا"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "AMiИ",
+        "from_id": "user8080371078",
+        "date": "2025-09-30T23:38:40"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67533,
+   "type": "message",
+   "date": "2025-09-30T23:38:26",
+   "date_unixtime": "1759262906",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "text": "داداش رو مود ریکته فقط😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "داداش رو مود ریکته فقط😂"
+    }
+   ]
+  },
+  {
+   "id": 67534,
+   "type": "message",
+   "date": "2025-09-30T23:38:32",
+   "date_unixtime": "1759262912",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67533,
+   "text": "😂😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😂😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67535,
+   "type": "message",
+   "date": "2025-09-30T23:38:49",
+   "date_unixtime": "1759262929",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67529,
+   "text": "فکر کنم سلام ممنونم رو هم با گوگل ترنسلیت نوشت😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر کنم سلام ممنونم رو هم با گوگل ترنسلیت نوشت😂"
+    }
+   ]
+  },
+  {
+   "id": 67536,
+   "type": "message",
+   "date": "2025-09-30T23:38:50",
+   "date_unixtime": "1759262930",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "text": "کاملا مثل پدر ها رفتار میکنه فقط ری اکت میده✅️🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کاملا مثل پدر ها رفتار میکنه فقط ری اکت میده✅️🤣"
+    }
+   ]
+  },
+  {
+   "id": 67537,
+   "type": "message",
+   "date": "2025-09-30T23:38:56",
+   "date_unixtime": "1759262936",
+   "from": "Kasra P🪻",
+   "from_id": "user6671052804",
+   "reply_to_message_id": 67529,
+   "text": "دیسلایک داد وای",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دیسلایک داد وای"
+    }
+   ]
+  },
+  {
+   "id": 67538,
+   "type": "message",
+   "date": "2025-09-30T23:39:00",
+   "date_unixtime": "1759262940",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67536,
+   "text": "دقیقاااا😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دقیقاااا😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67539,
+   "type": "message",
+   "date": "2025-09-30T23:39:11",
+   "date_unixtime": "1759262951",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "reply_to_message_id": 67535,
+   "text": "انگلیسمنش✅️",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "انگلیسمنش✅️"
+    }
+   ]
+  },
+  {
+   "id": 67540,
+   "type": "message",
+   "date": "2025-09-30T23:39:15",
+   "date_unixtime": "1759262955",
+   "edited": "2025-09-30T23:40:11",
+   "edited_unixtime": "1759263011",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    " \nPlease tell me the name of your channel."
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": " \nPlease tell me the name of your channel."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:40:11"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67541,
+   "type": "message",
+   "date": "2025-09-30T23:39:16",
+   "date_unixtime": "1759262956",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "reply_to_message_id": 67538,
+   "text": "🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67542,
+   "type": "message",
+   "date": "2025-09-30T23:39:18",
+   "date_unixtime": "1759262958",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "مردی که همیشه فکر میکند",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مردی که همیشه فکر میکند"
+    }
+   ]
+  },
+  {
+   "id": 67543,
+   "type": "message",
+   "date": "2025-09-30T23:39:24",
+   "date_unixtime": "1759262964",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67539,
+   "text": "🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67544,
+   "type": "message",
+   "date": "2025-09-30T23:39:39",
+   "date_unixtime": "1759262979",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "داره تحلیلتون میکنه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "داره تحلیلتون میکنه"
+    }
+   ]
+  },
+  {
+   "id": 67545,
+   "type": "message",
+   "date": "2025-09-30T23:39:43",
+   "date_unixtime": "1759262983",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67540,
+   "text": "سر اینم ریکت میده فقط😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سر اینم ریکت میده فقط😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67546,
+   "type": "message",
+   "date": "2025-09-30T23:40:02",
+   "date_unixtime": "1759263002",
+   "from": "رسول ایرانمنش",
+   "from_id": "user8262400930",
+   "reply_to_message_id": 67540,
+   "text": "😂\nمشتی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "😂\nمشتی"
+    }
+   ]
+  },
+  {
+   "id": 67547,
+   "type": "message",
+   "date": "2025-09-30T23:40:02",
+   "date_unixtime": "1759263002",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "reply_to_message_id": 67545,
+   "text": "مطمعن باش",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مطمعن باش"
+    }
+   ]
+  },
+  {
+   "id": 67548,
+   "type": "message",
+   "date": "2025-09-30T23:40:12",
+   "date_unixtime": "1759263012",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67546,
+   "text": "چه عجبببببب😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "چه عجبببببب😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67549,
+   "type": "message",
+   "date": "2025-09-30T23:40:18",
+   "date_unixtime": "1759263018",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67546,
+   "text": "خب خیالم راحت شد بابام نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب خیالم راحت شد بابام نیست"
+    }
+   ]
+  },
+  {
+   "id": 67550,
+   "type": "message",
+   "date": "2025-09-30T23:40:20",
+   "date_unixtime": "1759263020",
+   "from": "A.j",
+   "from_id": "user5546981256",
+   "reply_to_message_id": 67546,
+   "text": "اع فارسی بلدی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اع فارسی بلدی"
+    }
+   ]
+  },
+  {
+   "id": 67551,
+   "type": "message",
+   "date": "2025-09-30T23:40:22",
+   "date_unixtime": "1759263022",
+   "from": "رسول ایرانمنش",
+   "from_id": "user8262400930",
+   "reply_to_message_id": 67546,
+   "text": "لکنت دارم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "لکنت دارم"
+    }
+   ]
+  },
+  {
+   "id": 67552,
+   "type": "message",
+   "date": "2025-09-30T23:40:26",
+   "date_unixtime": "1759263026",
+   "from": "رسول ایرانمنش",
+   "from_id": "user8262400930",
+   "reply_to_message_id": 67549,
+   "text": "شاید هم باشم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شاید هم باشم"
+    }
+   ]
+  },
+  {
+   "id": 67553,
+   "type": "message",
+   "date": "2025-09-30T23:40:29",
+   "date_unixtime": "1759263029",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67546,
+   "text": "بیا اسم چنلتو بگو برادر😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بیا اسم چنلتو بگو برادر😂"
+    }
+   ]
+  },
+  {
+   "id": 67554,
+   "type": "message",
+   "date": "2025-09-30T23:40:37",
+   "date_unixtime": "1759263037",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67549,
+   "text": "اینقدر زود مطمعن نشو😔😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اینقدر زود مطمعن نشو😔😂"
+    }
+   ]
+  },
+  {
+   "id": 67555,
+   "type": "message",
+   "date": "2025-09-30T23:40:40",
+   "date_unixtime": "1759263040",
+   "edited": "2025-09-30T23:41:37",
+   "edited_unixtime": "1759263097",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67552,
+   "text": "سیشتیر بابا، بابام یکبار هم از کلمه مشتی استفاده نکرده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیشتیر بابا، بابام یکبار هم از کلمه مشتی استفاده نکرده"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:41:37"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67556,
+   "type": "message",
+   "date": "2025-09-30T23:40:57",
+   "date_unixtime": "1759263057",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "رسول پنج تا پیام داده و تو یکیش با خودش حرف زده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "رسول پنج تا پیام داده و تو یکیش با خودش حرف زده"
+    }
+   ]
+  },
+  {
+   "id": 67557,
+   "type": "message",
+   "date": "2025-09-30T23:41:01",
+   "date_unixtime": "1759263061",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67556,
+   "text": "ایلیا دلقک",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایلیا دلقک"
+    }
+   ]
+  },
+  {
+   "id": 67558,
+   "type": "message",
+   "date": "2025-09-30T23:41:05",
+   "date_unixtime": "1759263065",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "میکنمت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "میکنمت"
+    }
+   ]
+  },
+  {
+   "id": 67559,
+   "type": "message",
+   "date": "2025-09-30T23:41:12",
+   "date_unixtime": "1759263072",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "اسم بابای منو از کجا فهمیدی؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اسم بابای منو از کجا فهمیدی؟"
+    }
+   ]
+  },
+  {
+   "id": 67560,
+   "type": "message",
+   "date": "2025-09-30T23:41:13",
+   "date_unixtime": "1759263073",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67556,
+   "text": "🤣🤣🤣🤣🤣",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🤣🤣🤣🤣🤣"
+    }
+   ]
+  },
+  {
+   "id": 67561,
+   "type": "message",
+   "date": "2025-09-30T23:41:27",
+   "date_unixtime": "1759263087",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67559,
+   "text": "حاجی نمیدونم حدس زدم بخدا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "حاجی نمیدونم حدس زدم بخدا"
+    }
+   ]
+  },
+  {
+   "id": 67562,
+   "type": "message",
+   "date": "2025-09-30T23:41:39",
+   "date_unixtime": "1759263099",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67561,
+   "text": "گوه نخور دلقکککککککک",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "گوه نخور دلقکککککککک"
+    }
+   ]
+  },
+  {
+   "id": 67563,
+   "type": "message",
+   "date": "2025-09-30T23:41:55",
+   "date_unixtime": "1759263115",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67561,
+   "text": "راستشو بگو کی بهت گفته؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "راستشو بگو کی بهت گفته؟"
+    }
+   ]
+  },
+  {
+   "id": 67564,
+   "type": "message",
+   "date": "2025-09-30T23:42:01",
+   "date_unixtime": "1759263121",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "text": "بچه ها رسول سایلنت شد باز..",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بچه ها رسول سایلنت شد باز.."
+    }
+   ]
+  },
+  {
+   "id": 67565,
+   "type": "message",
+   "date": "2025-09-30T23:42:02",
+   "date_unixtime": "1759263122",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67563,
+   "text": "نه من لو نمیدم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه من لو نمیدم"
+    }
+   ]
+  },
+  {
+   "id": 67566,
+   "type": "message",
+   "date": "2025-09-30T23:42:08",
+   "date_unixtime": "1759263128",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67564,
+   "text": "فرشاد سایلنت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فرشاد سایلنت"
+    }
+   ]
+  },
+  {
+   "id": 67567,
+   "type": "message",
+   "date": "2025-09-30T23:42:08",
+   "date_unixtime": "1759263128",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67564,
+   "text": "بابا ایلیا عههههه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بابا ایلیا عههههه"
+    }
+   ]
+  },
+  {
+   "id": 67568,
+   "type": "message",
+   "date": "2025-09-30T23:42:26",
+   "date_unixtime": "1759263146",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "ببخشید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ببخشید"
+    }
+   ]
+  },
+  {
+   "id": 67569,
+   "type": "message",
+   "date": "2025-09-30T23:42:36",
+   "date_unixtime": "1759263156",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "بچها اسم بابای مهدی رسول نیست دروغ گفتم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بچها اسم بابای مهدی رسول نیست دروغ گفتم"
+    }
+   ]
+  },
+  {
+   "id": 67570,
+   "type": "message",
+   "date": "2025-09-30T23:42:37",
+   "date_unixtime": "1759263157",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67568,
+   "text": "عجب ادمی هستی🚶‍♀😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "عجب ادمی هستی🚶‍♀😂"
+    }
+   ]
+  },
+  {
+   "id": 67571,
+   "type": "message",
+   "date": "2025-09-30T23:42:42",
+   "date_unixtime": "1759263162",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/IMG_4497.MP4",
+   "file_name": "IMG_4497.MP4",
+   "file_size": 920685,
+   "thumbnail": "video_files/IMG_4497.MP4_thumb.jpg",
+   "thumbnail_file_size": 12412,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 960,
+   "height": 1260,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67572,
+   "type": "message",
+   "date": "2025-09-30T23:42:48",
+   "date_unixtime": "1759263168",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67569,
+   "text": "سیکتیر کن بابا شات فرستادم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیکتیر کن بابا شات فرستادم"
+    }
+   ]
+  },
+  {
+   "id": 67573,
+   "type": "message",
+   "date": "2025-09-30T23:42:54",
+   "date_unixtime": "1759263174",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67570,
+   "text": "بخدا اگه دیگه ازت دفاع کردم وقتی جواب خوش امد گوییتو ندادن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بخدا اگه دیگه ازت دفاع کردم وقتی جواب خوش امد گوییتو ندادن"
+    }
+   ]
+  },
+  {
+   "id": 67574,
+   "type": "message",
+   "date": "2025-09-30T23:43:13",
+   "date_unixtime": "1759263193",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67573,
+   "text": "ایلیا یه روزی گیرت بیارم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایلیا یه روزی گیرت بیارم"
+    }
+   ]
+  },
+  {
+   "id": 67575,
+   "type": "message",
+   "date": "2025-09-30T23:43:35",
+   "date_unixtime": "1759263215",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "فقط بگو کی بهت اسم بابامو گفته😂😭😭😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فقط بگو کی بهت اسم بابامو گفته😂😭😭😭"
+    }
+   ]
+  },
+  {
+   "id": 67576,
+   "type": "message",
+   "date": "2025-09-30T23:43:37",
+   "date_unixtime": "1759263217",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "مهدی درست صحبت کن بابات میبینه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "مهدی درست صحبت کن بابات میبینه"
+    }
+   ]
+  },
+  {
+   "id": 67577,
+   "type": "message",
+   "date": "2025-09-30T23:43:41",
+   "date_unixtime": "1759263221",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/IMG_4497.MP4",
+   "file_name": "IMG_4497.MP4",
+   "file_size": 920685,
+   "thumbnail": "video_files/IMG_4497.MP4_thumb.jpg",
+   "thumbnail_file_size": 12412,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 960,
+   "height": 1260,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67578,
+   "type": "message",
+   "date": "2025-09-30T23:43:42",
+   "date_unixtime": "1759263222",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67573,
+   "text": "بیا قبول کن این کار زیادی کثیف بود😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بیا قبول کن این کار زیادی کثیف بود😂"
+    }
+   ]
+  },
+  {
+   "id": 67579,
+   "type": "message",
+   "date": "2025-09-30T23:43:43",
+   "date_unixtime": "1759263223",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67576,
+   "text": "خفه شو",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خفه شو"
+    }
+   ]
+  },
+  {
+   "id": 67580,
+   "type": "message",
+   "date": "2025-09-30T23:44:17",
+   "date_unixtime": "1759263257",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67578,
+   "text": "کم کم دارید باعث میشید احساس کنم همچی یه توهم بوده و آینده رو پیشبینی کردم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "کم کم دارید باعث میشید احساس کنم همچی یه توهم بوده و آینده رو پیشبینی کردم"
+    }
+   ]
+  },
+  {
+   "id": 67581,
+   "type": "message",
+   "date": "2025-09-30T23:44:43",
+   "date_unixtime": "1759263283",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67580,
+   "text": "خفه شو ایلیا تورو خدا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خفه شو ایلیا تورو خدا"
+    }
+   ]
+  },
+  {
+   "id": 67582,
+   "type": "message",
+   "date": "2025-09-30T23:45:00",
+   "date_unixtime": "1759263300",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67581,
+   "text": "خفشو مهدی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خفشو مهدی"
+    }
+   ]
+  },
+  {
+   "id": 67583,
+   "type": "message",
+   "date": "2025-09-30T23:45:08",
+   "date_unixtime": "1759263308",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67582,
+   "text": "خفه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خفه"
+    }
+   ]
+  },
+  {
+   "id": 67584,
+   "type": "message",
+   "date": "2025-09-30T23:45:11",
+   "date_unixtime": "1759263311",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67583,
+   "text": "خفه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خفه"
+    }
+   ]
+  },
+  {
+   "id": 67585,
+   "type": "message",
+   "date": "2025-09-30T23:45:17",
+   "date_unixtime": "1759263317",
+   "edited": "2025-09-30T23:45:22",
+   "edited_unixtime": "1759263322",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "اسم بابای منو کی بهت گفته😭😭😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اسم بابای منو کی بهت گفته😭😭😭"
+    }
+   ]
+  },
+  {
+   "id": 67586,
+   "type": "message",
+   "date": "2025-09-30T23:45:29",
+   "date_unixtime": "1759263329",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "میدونی چیه مهدی من اینو خیلی وقته میخوام بهت بگم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "میدونی چیه مهدی من اینو خیلی وقته میخوام بهت بگم"
+    }
+   ]
+  },
+  {
+   "id": 67587,
+   "type": "message",
+   "date": "2025-09-30T23:45:45",
+   "date_unixtime": "1759263345",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "من زیر نظرت داشتم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "من زیر نظرت داشتم"
+    }
+   ]
+  },
+  {
+   "id": 67588,
+   "type": "message",
+   "date": "2025-09-30T23:46:49",
+   "date_unixtime": "1759263409",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67587,
+   "text": "خب",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب"
+    }
+   ]
+  },
+  {
+   "id": 67589,
+   "type": "message",
+   "date": "2025-09-30T23:47:00",
+   "date_unixtime": "1759263420",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67587,
+   "text": "اسم خودتو چرا گذاشتی رسول؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اسم خودتو چرا گذاشتی رسول؟"
+    }
+   ]
+  },
+  {
+   "id": 67590,
+   "type": "message",
+   "date": "2025-09-30T23:47:02",
+   "date_unixtime": "1759263422",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "file": "stickers/sticker.webp",
+   "file_name": "sticker.webp",
+   "file_size": 19442,
+   "thumbnail": "stickers/sticker.webp_thumb.jpg",
+   "thumbnail_file_size": 11038,
+   "media_type": "sticker",
+   "sticker_emoji": "😂",
+   "mime_type": "image/webp",
+   "width": 468,
+   "height": 512,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67591,
+   "type": "message",
+   "date": "2025-09-30T23:47:16",
+   "date_unixtime": "1759263436",
+   "edited": "2025-09-30T23:47:28",
+   "edited_unixtime": "1759263448",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "دلم برات تنگ شده پسرم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "دلم برات تنگ شده پسرم"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "єℓι",
+        "from_id": "user171334138",
+        "date": "2025-09-30T23:47:45"
+       },
+       {
+        "from": "رسول ایرانمنش",
+        "from_id": "user8262400930",
+        "date": "2025-09-30T23:47:28"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 67592,
+   "type": "message",
+   "date": "2025-09-30T23:47:18",
+   "date_unixtime": "1759263438",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "وای ایلیا دلقکی به خدا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "وای ایلیا دلقکی به خدا"
+    }
+   ]
+  },
+  {
+   "id": 67593,
+   "type": "message",
+   "date": "2025-09-30T23:47:19",
+   "date_unixtime": "1759263439",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "برگرد‌ خونه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "برگرد‌ خونه"
+    }
+   ]
+  },
+  {
+   "id": 67594,
+   "type": "message",
+   "date": "2025-09-30T23:47:26",
+   "date_unixtime": "1759263446",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67591,
+   "text": "بابا؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بابا؟"
+    }
+   ]
+  },
+  {
+   "id": 67595,
+   "type": "message",
+   "date": "2025-09-30T23:47:34",
+   "date_unixtime": "1759263454",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67593,
+   "text": "اذیتم میکنین😭 نمیتونم برگردم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اذیتم میکنین😭 نمیتونم برگردم"
+    }
+   ]
+  },
+  {
+   "id": 67596,
+   "type": "message",
+   "date": "2025-09-30T23:48:01",
+   "date_unixtime": "1759263481",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67591,
+   "text": "ایلیا خیلی خوبی😂😂😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایلیا خیلی خوبی😂😂😂"
+    }
+   ]
+  },
+  {
+   "id": 67597,
+   "type": "message",
+   "date": "2025-09-30T23:48:04",
+   "date_unixtime": "1759263484",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "من کار میکنم از صب تا شب قول میدم ایندفعه خوب رفتار کنم ببخشید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "من کار میکنم از صب تا شب قول میدم ایندفعه خوب رفتار کنم ببخشید"
+    }
+   ]
+  },
+  {
+   "id": 67598,
+   "type": "message",
+   "date": "2025-09-30T23:48:18",
+   "date_unixtime": "1759263498",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67597,
+   "text": "سیشتیر بابا همتون همینو میجید",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "سیشتیر بابا همتون همینو میجید"
+    }
+   ]
+  },
+  {
+   "id": 67599,
+   "type": "message",
+   "date": "2025-09-30T23:48:19",
+   "date_unixtime": "1759263499",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67596,
+   "text": "شما عروسی هستی که خبرشو بهم میدادن؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شما عروسی هستی که خبرشو بهم میدادن؟"
+    }
+   ]
+  },
+  {
+   "id": 67600,
+   "type": "message",
+   "date": "2025-09-30T23:48:31",
+   "date_unixtime": "1759263511",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67599,
+   "text": "هااا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هااا"
+    }
+   ]
+  },
+  {
+   "id": 67601,
+   "type": "message",
+   "date": "2025-09-30T23:48:33",
+   "date_unixtime": "1759263513",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "این ایلیا ایلیا که میگید کیه؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "این ایلیا ایلیا که میگید کیه؟"
+    }
+   ]
+  },
+  {
+   "id": 67602,
+   "type": "message",
+   "date": "2025-09-30T23:48:45",
+   "date_unixtime": "1759263525",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67601,
+   "text": "والا نمیشناسم😔😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "والا نمیشناسم😔😂"
+    }
+   ]
+  },
+  {
+   "id": 67603,
+   "type": "message",
+   "date": "2025-09-30T23:48:49",
+   "date_unixtime": "1759263529",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    "  این کیه؟"
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "رسول ایرانمنش",
+     "user_id": 8262400930
+    },
+    {
+     "type": "plain",
+     "text": "  این کیه؟"
+    }
+   ]
+  },
+  {
+   "id": 67604,
+   "type": "message",
+   "date": "2025-09-30T23:48:53",
+   "date_unixtime": "1759263533",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67603,
+   "text": "بکنت",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بکنت"
+    }
+   ]
+  },
+  {
+   "id": 67605,
+   "type": "message",
+   "date": "2025-09-30T23:48:55",
+   "date_unixtime": "1759263535",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "ببخشیدا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ببخشیدا"
+    }
+   ]
+  },
+  {
+   "id": 67606,
+   "type": "message",
+   "date": "2025-09-30T23:49:02",
+   "date_unixtime": "1759263542",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "داری میری رو مخم ایلیا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "داری میری رو مخم ایلیا"
+    }
+   ]
+  },
+  {
+   "id": 67607,
+   "type": "message",
+   "date": "2025-09-30T23:49:07",
+   "date_unixtime": "1759263547",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "بسه دیگه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بسه دیگه"
+    }
+   ]
+  },
+  {
+   "id": 67608,
+   "type": "message",
+   "date": "2025-09-30T23:49:08",
+   "date_unixtime": "1759263548",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "ایلیا کیه؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایلیا کیه؟"
+    }
+   ]
+  },
+  {
+   "id": 67609,
+   "type": "message",
+   "date": "2025-09-30T23:49:13",
+   "date_unixtime": "1759263553",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "خنده دار نیست",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خنده دار نیست"
+    }
+   ]
+  },
+  {
+   "id": 67610,
+   "type": "message",
+   "date": "2025-09-30T23:49:40",
+   "date_unixtime": "1759263580",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67609,
+   "text": "نظر الی مهمه نه تو",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نظر الی مهمه نه تو"
+    }
+   ]
+  },
+  {
+   "id": 67611,
+   "type": "message",
+   "date": "2025-09-30T23:49:42",
+   "date_unixtime": "1759263582",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/IMG_4497.MP4",
+   "file_name": "IMG_4497.MP4",
+   "file_size": 920685,
+   "thumbnail": "video_files/IMG_4497.MP4_thumb.jpg",
+   "thumbnail_file_size": 12412,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 3,
+   "width": 960,
+   "height": 1260,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67612,
+   "type": "message",
+   "date": "2025-09-30T23:49:52",
+   "date_unixtime": "1759263592",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67610,
+   "text": "خفه شو",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خفه شو"
+    }
+   ]
+  },
+  {
+   "id": 67613,
+   "type": "message",
+   "date": "2025-09-30T23:50:33",
+   "date_unixtime": "1759263633",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67612,
+   "via_bot": "@Persian_Meme_Bot",
+   "file": "voice_messages/audio_1@30-09-2025_23-50-33.ogg",
+   "file_size": 16988,
+   "media_type": "voice_message",
+   "mime_type": "audio/ogg",
+   "duration_seconds": 1,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67614,
+   "type": "message",
+   "date": "2025-09-30T23:51:39",
+   "date_unixtime": "1759263699",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67610,
+   "text": "به نظرم بیاین این بحث کثیفو ادامه ندین😂",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "به نظرم بیاین این بحث کثیفو ادامه ندین😂"
+    }
+   ]
+  },
+  {
+   "id": 67615,
+   "type": "message",
+   "date": "2025-09-30T23:51:58",
+   "date_unixtime": "1759263718",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67614,
+   "text": "هنوز مهمه بدونیم اقای ممبر جدید از کدوم چنل اومده ولی",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "هنوز مهمه بدونیم اقای ممبر جدید از کدوم چنل اومده ولی"
+    }
+   ]
+  },
+  {
+   "id": 67616,
+   "type": "message",
+   "date": "2025-09-30T23:52:09",
+   "date_unixtime": "1759263729",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67615,
+   "text": "ایلیا کصکش میگم بس کن",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ایلیا کصکش میگم بس کن"
+    }
+   ]
+  },
+  {
+   "id": 67617,
+   "type": "message",
+   "date": "2025-09-30T23:52:22",
+   "date_unixtime": "1759263742",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67615,
+   "text": "تا وقتی جواب نده کاری از دستمون برنمیاد🚶‍♀",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "تا وقتی جواب نده کاری از دستمون برنمیاد🚶‍♀"
+    }
+   ]
+  },
+  {
+   "id": 67618,
+   "type": "message",
+   "date": "2025-09-30T23:52:33",
+   "date_unixtime": "1759263753",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67617,
+   "text": "الی خودشه😭😭😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "الی خودشه😭😭😭"
+    }
+   ]
+  },
+  {
+   "id": 67619,
+   "type": "message",
+   "date": "2025-09-30T23:52:41",
+   "date_unixtime": "1759263761",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67618,
+   "text": "(میدونم)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "(میدونم)"
+    }
+   ]
+  },
+  {
+   "id": 67620,
+   "type": "message",
+   "date": "2025-09-30T23:52:49",
+   "date_unixtime": "1759263769",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67619,
+   "text": "خب پس ادامش نده",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "خب پس ادامش نده"
+    }
+   ]
+  },
+  {
+   "id": 67621,
+   "type": "message",
+   "date": "2025-09-30T23:52:50",
+   "date_unixtime": "1759263770",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "لطفا",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "لطفا"
+    }
+   ]
+  },
+  {
+   "id": 67622,
+   "type": "message",
+   "date": "2025-09-30T23:52:52",
+   "date_unixtime": "1759263772",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "نکنه فک میکنین اقای ممبر جدید منم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نکنه فک میکنین اقای ممبر جدید منم"
+    }
+   ]
+  },
+  {
+   "id": 67623,
+   "type": "message",
+   "date": "2025-09-30T23:52:54",
+   "date_unixtime": "1759263774",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/xtyexzmqohndehzyhmqipqgubypnqgswfonfvrgsrcowqixfzdxkhwdhsebeopkl.mp4",
+   "file_name": "xtyexzmqohndehzyhmqipqgubypnqgswfonfvrgsrcowqixfzdxkhwdhsebeopkl.mp4",
+   "file_size": 212710,
+   "thumbnail": "video_files/xtyexzmqohndehzyhmqipqgubypnqgswfonfvrgsrcowqixfzdxkhwdhsebeopkl.mp4_thumb.jpg",
+   "thumbnail_file_size": 10528,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 1,
+   "width": 1280,
+   "height": 578,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67624,
+   "type": "message",
+   "date": "2025-09-30T23:52:56",
+   "date_unixtime": "1759263776",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "شوخی جالبی نیست.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "شوخی جالبی نیست."
+    }
+   ]
+  },
+  {
+   "id": 67625,
+   "type": "message",
+   "date": "2025-09-30T23:53:08",
+   "date_unixtime": "1759263788",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "اها نکته قضیه همین بود؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "اها نکته قضیه همین بود؟"
+    }
+   ]
+  },
+  {
+   "id": 67626,
+   "type": "message",
+   "date": "2025-09-30T23:53:48",
+   "date_unixtime": "1759263828",
+   "from": "AMiИ",
+   "from_id": "user8080371078",
+   "text": "بابای مهدی اسمشو به ایلیا تغییر داده بود این همه مدت؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "بابای مهدی اسمشو به ایلیا تغییر داده بود این همه مدت؟"
+    }
+   ]
+  },
+  {
+   "id": 67627,
+   "type": "message",
+   "date": "2025-09-30T23:54:05",
+   "date_unixtime": "1759263845",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "reply_to_message_id": 67626,
+   "text": "امین😭😭😭😭😭😭",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "امین😭😭😭😭😭😭"
+    }
+   ]
+  },
+  {
+   "id": 67628,
+   "type": "message",
+   "date": "2025-09-30T23:54:07",
+   "date_unixtime": "1759263847",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "واااااااااای",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "واااااااااای"
+    }
+   ]
+  },
+  {
+   "id": 67629,
+   "type": "message",
+   "date": "2025-09-30T23:54:11",
+   "date_unixtime": "1759263851",
+   "from": "Mh",
+   "from_id": "user8327848558",
+   "text": "روانی شدمممممممم",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "روانی شدمممممممم"
+    }
+   ]
+  },
+  {
+   "id": 67630,
+   "type": "message",
+   "date": "2025-09-30T23:54:15",
+   "date_unixtime": "1759263855",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67626,
+   "via_bot": "@Persian_Meme_Bot",
+   "file": "video_files/video_1@30-09-2025_23-54-15.mp4",
+   "file_size": 502760,
+   "thumbnail": "video_files/video_1@30-09-2025_23-54-15.mp4_thumb.jpg",
+   "thumbnail_file_size": 824,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 7,
+   "width": 720,
+   "height": 640,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67631,
+   "type": "message",
+   "date": "2025-09-30T23:55:21",
+   "date_unixtime": "1759263921",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "فکر میکردین من اینکارو کردم؟",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "فکر میکردین من اینکارو کردم؟"
+    }
+   ]
+  },
+  {
+   "id": 67632,
+   "type": "message",
+   "date": "2025-09-30T23:55:34",
+   "date_unixtime": "1759263934",
+   "from": "َ",
+   "from_id": "user543804052",
+   "text": "الی این خنجر از پشتت رو هیچوقت یادم نمیره💔",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "الی این خنجر از پشتت رو هیچوقت یادم نمیره💔"
+    }
+   ]
+  },
+  {
+   "id": 67633,
+   "type": "message",
+   "date": "2025-09-30T23:56:36",
+   "date_unixtime": "1759263996",
+   "from": "єℓι",
+   "from_id": "user171334138",
+   "reply_to_message_id": 67632,
+   "text": "روزگار بدی شده😔💔",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "روزگار بدی شده😔💔"
+    }
+   ]
+  },
+  {
+   "id": 67634,
+   "type": "message",
+   "date": "2025-09-30T23:57:05",
+   "date_unixtime": "1759264025",
+   "from": "َ",
+   "from_id": "user543804052",
+   "file": "video_files/xtyexzmqohndehzyhmqipqgubypnqgswfonfvrgsrcowqixfzdxkhwdhsebeopkl.mp4",
+   "file_name": "xtyexzmqohndehzyhmqipqgubypnqgswfonfvrgsrcowqixfzdxkhwdhsebeopkl.mp4",
+   "file_size": 212710,
+   "thumbnail": "video_files/xtyexzmqohndehzyhmqipqgubypnqgswfonfvrgsrcowqixfzdxkhwdhsebeopkl.mp4_thumb.jpg",
+   "thumbnail_file_size": 10528,
+   "media_type": "animation",
+   "mime_type": "video/mp4",
+   "duration_seconds": 1,
+   "width": 1280,
+   "height": 578,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 67635,
+   "type": "message",
+   "date": "2025-10-01T00:01:14",
+   "date_unixtime": "1759264274",
+   "from": "# panisa",
+   "from_id": "user7567296698",
+   "reply_to_message_id": 67385,
+   "text": "نه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه"
+    }
+   ]
+  },
+  {
+   "id": 67636,
+   "type": "message",
+   "date": "2025-10-01T00:02:31",
+   "date_unixtime": "1759264351",
+   "from": "َ",
+   "from_id": "user543804052",
+   "reply_to_message_id": 67635,
+   "text": "نه",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "نه"
+    }
+   ]
+  }
+ ]
+}
